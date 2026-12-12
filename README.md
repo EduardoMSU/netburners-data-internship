@@ -21,11 +21,20 @@ I work on a three-person data team. On game days I handle live tracking and in-g
 
 ### 🏀 Game Tracker App
 A browser-based app I built to replace pen-and-paper tracking during games.
-- Lineup picker, scoring log with game clock, and timeout tracking (team and media)
-- Live score for both teams, with player-by-player scoring for our team
-- Box score by quarter, player minutes, and +/- for the whole game
-- Shot map, and an export that pastes straight into Google Sheets
-- **Built with:** HTML, CSS, JavaScript
+
+**[▶ Try the live app](https://EduardoMSU.github.io/netburners-data-internship/game-tracker/)**
+
+- **Interactive shot map**: click the court to log made or missed shots; the app works out 2, 3 or 4-point (half-court) shots from where you click
+- **Live scoring for both teams**, with possession tracking, the league's 3D bonus point, and free throws
+- **Running game clock** with keyboard shortcuts for fast entry during play
+- **Lineups and substitutions**, with minutes played and +/- for every player
+- **Fouls**, with foul-out warnings and team bonus tracking
+- **Timeouts** (team and media), checked against league limits
+- **Box score** by quarter and for the full game, including rebounds, assists, steals and blocks
+- **Player of the game and of each quarter**, ranked by a Game Score–style rating
+- **Shot charts** filtered by team, player, quarter and result, with shooting % by court area
+- **Edit or delete any play**, save a game as its own file, and resume a game from a saved file
+- **Built with:** HTML, CSS, JavaScript (no frameworks)
 
 ### 📊 Basketball Data Spreadsheet
 The team's box score workbook.
