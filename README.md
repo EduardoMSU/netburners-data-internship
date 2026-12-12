@@ -22,7 +22,7 @@ I work on a three-person data team. On game days I handle live tracking and in-g
 ### 🏀 Game Tracker App
 A browser-based app I built to replace pen-and-paper tracking during games.
 
-**[▶ Try the live app](https://EduardoMSU.github.io/netburners-data-internship/game-tracker/)**
+**[▶ Try the live app](https://EduardoMSU.github.io/netburners-data-internship/game-tracker/index.html)**
 
 - **Interactive shot map**: click the court to log made or missed shots; the app works out 2, 3 or 4-point (half-court) shots from where you click
 - **Live scoring for both teams**, with possession tracking, the league's 3D bonus point, and free throws
