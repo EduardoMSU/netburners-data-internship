@@ -36,12 +36,14 @@ A browser-based app I built to replace pen-and-paper tracking during games.
 - **Edit or delete any play**, save a game as its own file, and resume a game from a saved file
 - **Built with:** HTML, CSS, JavaScript (no frameworks)
 
+**[📂 About the app](game-tracker/screenshots)**
+
 ### 📊 Basketball Data Spreadsheet
-The team's box score workbook.
-- Per-minute stats so bench players and starters can be compared fairly
-- Z-scores showing how far each player is above or below the team average
-- Feeds the quarter reports and the Player of the Game pick
-- **Built with:** Google Sheets
+The team's box score workbook, with per-minute stats and z-scores so starters and bench players can be compared fairly.
+
+**[📂 View the project](box-score-spreadsheet/)** · **[⬇ Download the sample workbook](box-score-spreadsheet/Basketball_Data_Spreadsheet_Sample.xlsx)**
+
+![Sample box score](box-score-spreadsheet/box-score-screenshot.png)
 
 ### 🎙️ Player of the Game Reporting
 How I turn the box score into a quick, clear stat line for the media during the game.
