@@ -43,7 +43,7 @@ The team's box score workbook, with per-minute stats and z-scores so starters an
 
 **[📂 View the project](box-score-spreadsheet/)** · **[⬇ Download the sample workbook](box-score-spreadsheet/Basketball_Data_Spreadsheet_Sample.xlsx)**
 
-![Sample box score](box-score-spreadsheet/box-score-screenshot.png)
+![Sample box score](box-score-spreadsheet/google-sheets-screenshot.png)
 
 ### 🎙️ Player of the Game Reporting
 How I turn the box score into a quick, clear stat line for the media during the game.
