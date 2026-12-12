@@ -1,6 +1,6 @@
 # 🏀 Game Tracker (Demo)
 
-## [▶ Open the live app](https://EduardoMSU.github.io/REPO-NAME/game-tracker/index.html)
+## [▶ Open the live app](https://EduardoMSU.github.io/netburners-data-internship/game-tracker/index.html)
 
 This is a demo version of the game tracker I built and use during NetBurners games. It loads a made-up sample game through 3 quarters. Try playing the 4th:
 
